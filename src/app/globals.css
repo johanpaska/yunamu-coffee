@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-navy: #132033;
+  --color-copper: #BC866E;
+  --color-ivory: #F5F1ED;
+  --color-taupe: #D6C5B9;
+  --color-slate: #667586;
+  --color-charcoal: #252A32;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    letter-spacing: -0.01em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Victory Striker Sans Demo — strictly for Menu Card titles, zero clipping */
+.font-card {
+  line-height: 1.28;
+  padding-top: 0.14em;
+  overflow: visible;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.receipt-edge {
+  background-image: radial-gradient(circle at 8px 0, transparent 6px, #ffffff 6.5px);
+  background-size: 16px 8px;
+  background-repeat: repeat-x;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #252a32 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-receipt {
+    display: block !important;
+    box-shadow: none !important;
+    margin: 0 auto !important;
+    max-width: 340px !important;
+  }
+}

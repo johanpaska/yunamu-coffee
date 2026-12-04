@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Next.js & OpenNext build outputs
+.next/
+.open-next/
+.wrangler/
+out/
+
+# Local runtime database
+data/
+
+# Env & OS
+.env*
+.DS_Store
+*.log
+*.tsbuildinfo
