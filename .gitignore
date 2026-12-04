@@ -5,6 +5,7 @@ node_modules/
 .next/
 .open-next/
 .wrangler/
+cloudflare-pages/dist/
 out/
 
 # Local runtime database

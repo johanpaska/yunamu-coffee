@@ -1,0 +1,11 @@
+{
+  "name": "yunamu-coffee",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2025-09-27",
+  "services": [
+    {
+      "binding": "WORKER",
+      "service": "yunamu-coffee"
+    }
+  ]
+}

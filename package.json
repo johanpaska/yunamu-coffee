@@ -8,7 +8,9 @@
     "start": "next start -p 3030",
     "lint": "next lint",
     "cf:build": "opennextjs-cloudflare build",
-    "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
+    "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf:deploy:pages": "rm -rf cloudflare-pages/dist && cp -r .open-next/assets cloudflare-pages/dist && cp cloudflare-pages/_worker.js cloudflare-pages/dist/_worker.js && wrangler --cwd cloudflare-pages pages deploy dist --project-name yunamu-coffee --branch main --commit-dirty=true",
+    "cf:deploy:all": "npm run cf:deploy && npm run cf:deploy:pages"
   },
   "dependencies": {
     "@opennextjs/cloudflare": "^1.20.20",
