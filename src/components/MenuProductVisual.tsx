@@ -99,21 +99,21 @@ export function getItemImageSrc(
   if (match) {
     const num = Number(match[1]);
     if (num >= 1 && num <= 50) {
-      return `/images/menu/menu-${match[1]}.png`;
+      return `/images/menu/menu-${match[1]}.png?v=2`;
     }
   }
 
   const fallbackByCat: Record<string, string> = {
-    "cat-coffee": "/images/menu/menu-05.png",
-    "cat-manual": "/images/menu/menu-12.png",
-    "cat-noncoffee": "/images/menu/menu-16.png",
-    "cat-mocktail": "/images/menu/menu-23.png",
-    "cat-main": "/images/menu/menu-31.png",
-    "cat-ricebowl": "/images/menu/menu-36.png",
-    "cat-pasta": "/images/menu/menu-42.png",
-    "cat-lightmeal": "/images/menu/menu-47.png",
+    "cat-coffee": "/images/menu/menu-05.png?v=2",
+    "cat-manual": "/images/menu/menu-12.png?v=2",
+    "cat-noncoffee": "/images/menu/menu-16.png?v=2",
+    "cat-mocktail": "/images/menu/menu-23.png?v=2",
+    "cat-main": "/images/menu/menu-31.png?v=2",
+    "cat-ricebowl": "/images/menu/menu-36.png?v=2",
+    "cat-pasta": "/images/menu/menu-42.png?v=2",
+    "cat-lightmeal": "/images/menu/menu-47.png?v=2",
   };
-  return fallbackByCat[item.categoryId] || "/images/menu/menu-05.png";
+  return fallbackByCat[item.categoryId] || "/images/menu/menu-05.png?v=2";
 }
 
 interface MenuProductVisualProps {
